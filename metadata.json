@@ -1,0 +1,8 @@
+{
+  "name": "SIHADIR — Sistem Informasi Kehadiran Mahasiswa",
+  "description": "Sistem Informasi Kehadiran Mahasiswa untuk kelas MPI 3-A yang mendukung pencatatan, pemantauan, verifikasi izin/sakit, dan rekapitulasi kehadiran berbasis peran Admin Kelas, Dosen, dan Mahasiswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
